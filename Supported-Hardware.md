@@ -1,41 +1,77 @@
 
+### Summary - Quick Links
+
+<table>
+    <tr>
+        <th><a href="#supported-sensor-boards">Supported Sensors</a></th>
+    </tr>
+    <tr>
+        <td><a href="#tle4964-3m-shield-2go">TLE4964-3M S2Go</a></td>
+    </tr>    
+    <tr>
+        <td><a href="#tle4922-speed-sensor-kit-2go">TLE4922 K2Go</a></td>
+    </tr>
+    <tr>
+        <td><a href="#other-hall-sensors">Other sensors</a></td>
+    </tr>
+</table> 
+<table>
+    <tr>
+        <th><a href="#supported-mcu-platforms">Supported MCU Platforms</a></td>
+    </tr>
+    <tr>
+        <td><a href="#verified-mcu-boards">Verified MCU Boards</a></td>
+    </tr>    
+    <tr>
+        <td><a href="#other-mcu-platforms">Other MCU Platforms</a></td>
+    </tr>
+</table>
+
 ### Supported Sensor Boards
 
-<details>
-    <summary><a name="tle49643ms2go"></a> TLE4964-3M Shields2Go </summary>
-<br>
-<img src="img/tle4964-pcb-front-small.jpg" width="200px">
+#### TLE4964-3M Shield 2Go
 
-* [Product website]()
-* [Datasheet]()
-* [Shield2Go Quick Start Guide](https://www.infineon.com/dgdl/Infineon-Getting%20Started%20TLE4964-3M-GettingStarted-v01_00-EN.pdf?fileId=5546d4626c1f3dc3016c247703c10dfa) (Arduino)
+
+<img src="img/TLE4964-3M_Shield_2Go_V01-00-00.png" width="600px">
+<details>
+    <summary><a name="tle4922kit2go"></a> More information about the TLE4964-3M </summary>
+
+* [Getting Started](Getting-Started). Check this Arduino getting started tutorial using this Shield 2Go.
+* [Quick Start Guide S2Go](https://www.infineon.com/dgdl/Infineon-Getting%20Started%20TLE4964-3M-GettingStarted-v01_00-EN.pdf?fileId=5546d4626c1f3dc3016c247703c10dfa) (Arduino)
+* [Product website](https://www.infineon.com/cms/en/product/evaluation-boards/s2go_hall_tle4964-3m)
+* [TLE4964-3M Datasheet](https://www.infineon.com/dgdl/Infineon-TLE4964_3M-DS-v01_00-en.pdf?fileId=db3a30433cabdd35013cc94b7c0f64f9)
 
 </details>
 
+#### TLE4922 Speed Sensor Kit 2Go 
+
+<img src="img/speed-2go-kit.png" width="400px">
+
+The following kit includes the an XMC1100 microcontroller onboard. To be used with the [Hall Speed API](Library-Details#hall-speed-api).
+
 <details>
-    <summary><a name="tle4922kit2go"></a> TLE4922 Speed Sensor Kit 2Go </summary>
-<br>
+    <summary>More information about the TLE4922</summary>
 
-<img src="img/speed-2go-kit.png" width="200px">
-
-* [Product website]()
-* [Datasheet]()
+* [Product website](https://www.infineon.com/cms/en/product/promopages/sensors-2go/#Speed-2GO)
+* [User Manual](https://www.infineon.com/dgdl/Infineon-TLE4922_user_manual-UM-v01_00-EN.pdf?fileId=5546d4625b62cd8a015b90ac37152d5d)
+* **Note**. This library does not include SICI configuration interface support.
 
 </details>
 
-<details>
-    <summary><a name="otherHalls"></a> Other Hall sensors </summary>
-<br>
+#### Other Hall sensors
 
 This firmware library can be configured to operate any **single output open collector hall switch** of the Infineon family.
+And additional GPIO output is supported for microcontroller switch controlled power.
+
+<img src="img/generic-hall-switch-diagram.png" width=500px>
 
 In fact, this library can be used with any generic active-low single output binary sensor ;)
 
-Find out more about particular hall switches and their features on the link to the Infineon hall switches [product website]().
+Find out more hall switches on the Infineon magnetic sensors [website](https://www.infineon.com/cms/en/product/sensor/magnetic-sensors/).
 
-</details>
+### Supported MCU Platforms
 
-### Verified MCU Eval Platforms
+#### Verified MCU Boards
 
 The library examples have been built and successfully executed on the following hardware platforms:
 
@@ -45,29 +81,27 @@ MCU Platforms |
 [XMC1100 Boot Kit](https://www.infineon.com/cms/en/product/evaluation-boards/kit_xmc11_boot_001/#ispnTab1) |
 [XMC4700 Relax Kit for 5V Shields](https://www.infineon.com/cms/en/product/evaluation-boards/kit_xmc47_relax_5v_ad_v1/) |
 [Arduino Uno Rev3](https://store.arduino.cc/arduino-uno-rev3) | 
-<!-- [asdf](dfdf) -->  
 
-
+<br>
 <details>
   <summary>Shield 2Go Adapter for Uno Boards</summary>
+
 The Shield2Go form factor is designed to be stacked directly into the XCM 2Go microcontroller board. The [MyIoT Adapter Shield](https://www.infineon.com/cms/en/product/evaluation-boards/my-iot-adapter/) can be used to attach the Shield2Go with any Arduino UNO hardware compatible boards. 
 
-<img src="docs/img/xmc2go.jpg" height="70px"><img src="https://www.infineon.com/export/sites/default/media/products/Microcontrollers/devel_tools_SW/XMC1100_Boot-Kit.jpg_620533323.jpg" height="120px">
-
-The firmware pin allocation is configured for the usage of **Socket 2/3** of the MyIoT Adapter Shield. The **Socket 1 configuration is not available**.
+<img src="img/xmc2go.jpg" height="70px"><img src="https://www.infineon.com/export/sites/default/media/products/Microcontrollers/devel_tools_SW/XMC1100_Boot-Kit.jpg_620533323.jpg" height="120px">
 
 <img src="https://www.infineon.com/export/sites/default/_images/product/evaluation-boards/Shield2Go_Adapter_board_top_view.jpg_1889680109.jpg" width="150px">
 
 Check the [Quick Start Guide](https://www.infineon.com/dgdl/Infineon-quick_starter_guide-Shield2Go_MY_IoT_Adapter-GS-v01_00-EN.pdf?fileId=5546d462677d0f460167bbdbd8521af9) for the complete information and pinout diagram of the MyIoT adapter.
 </details>
 
-<details>
-  <summary>Other platforms</summary>
-</details>
+#### Other MCU platforms 
 
-#### Additional hardware platforms 
+The library is developed for easy portability to any general purpose microcontroller platform including a one digital input. And optionally, an additional digital output. 
+Check the circuit [diagram](#other-hall-sensors) above.
 
-The library is meant to be directly compatible with any other Arduino UNO platforms. Any new validated hardware platform will be added to the MCU Platforms list above.
+The supported software framework already allow the usage of multiple microcontroller evaluation boards. 
 
-For any other custom configuration, please check the specific PCB documentation. The information about the IC component can be found in the respective TLE4964-3M [datasheet](https://www.infineon.com/dgdl/Infineon-TLE4964_3M-DS-v01_00-en.pdf?fileId=db3a30433cabdd35013cc94b7c0f64f9).
+If still not supported, please check the [Porting Guide](Library-Details#porting-guide) to integrate the library in your custom software framework and hardware platform.
+
 
