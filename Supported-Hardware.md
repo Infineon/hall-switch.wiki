@@ -4,25 +4,18 @@
 <table>
     <tr>
         <th><a href="#supported-sensor-boards">Supported Sensors</a></th>
-    </tr>
-    <tr>
-        <td><a href="#tle4964-3m-shield-2go">TLE4964-3M S2Go</a></td>
-    </tr>    
-    <tr>
-        <td><a href="#tle4922-speed-sensor-kit-2go">TLE4922 K2Go</a></td>
-    </tr>
-    <tr>
-        <td><a href="#other-hall-sensors">Other sensors</a></td>
-    </tr>
-</table> 
-<table>
-    <tr>
         <th><a href="#supported-mcu-platforms">Supported MCU Platforms</a></td>
     </tr>
     <tr>
+        <td><a href="#tle4964-3m-shield-2go">TLE4964-3M S2Go</a></td>
         <td><a href="#verified-mcu-boards">Verified MCU Boards</a></td>
     </tr>    
     <tr>
+        <td><a href="#tle4922-speed-sensor-kit-2go">TLE4922 K2Go</a></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><a href="#other-hall-sensors">Other sensors</a></td>
         <td><a href="#other-mcu-platforms">Other MCU Platforms</a></td>
     </tr>
 </table>
@@ -31,10 +24,12 @@
 
 #### TLE4964-3M Shield 2Go
 
-
 <img src="img/TLE4964-3M_Shield_2Go_V01-00-00.png" width="600px">
+
 <details>
     <summary><a name="tle4922kit2go"></a> More information about the TLE4964-3M </summary>
+
+<br>
 
 * [Getting Started](Getting-Started). Check this Arduino getting started tutorial using this Shield 2Go.
 * [Quick Start Guide S2Go](https://www.infineon.com/dgdl/Infineon-Getting%20Started%20TLE4964-3M-GettingStarted-v01_00-EN.pdf?fileId=5546d4626c1f3dc3016c247703c10dfa) (Arduino)
@@ -51,6 +46,8 @@ The following kit includes the an XMC1100 microcontroller onboard. To be used wi
 
 <details>
     <summary>More information about the TLE4922</summary>
+
+<br>
 
 * [Product website](https://www.infineon.com/cms/en/product/promopages/sensors-2go/#Speed-2GO)
 * [User Manual](https://www.infineon.com/dgdl/Infineon-TLE4922_user_manual-UM-v01_00-EN.pdf?fileId=5546d4625b62cd8a015b90ac37152d5d)
@@ -85,6 +82,8 @@ MCU Platforms |
 <br>
 <details>
   <summary>Shield 2Go Adapter for Uno Boards</summary>
+
+<br>
 
 The Shield2Go form factor is designed to be stacked directly into the XCM 2Go microcontroller board. The [MyIoT Adapter Shield](https://www.infineon.com/cms/en/product/evaluation-boards/my-iot-adapter/) can be used to attach the Shield2Go with any Arduino UNO hardware compatible boards. 
 
