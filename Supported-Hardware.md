@@ -1,13 +1,10 @@
 
 ### Supported Sensor Boards
 
-#### <a name="tle49643ms2go"></a> TLE4964-3M Shields2Go
-
-<img src="img/tle4964-pcb-front-small.jpg" width="200px">
-
-
 <details>
-    <summary> More info about the <b>TLE4964-3M</b> sensor</summary>
+    <summary><a name="tle49643ms2go"></a> TLE4964-3M Shields2Go </summary>
+<br>
+<img src="img/tle4964-pcb-front-small.jpg" width="200px">
 
 * [Product website]()
 * [Datasheet]()
@@ -15,25 +12,28 @@
 
 </details>
 
-#### <a name="tle4922kit2go"></a> TLE4922 Speed Sensor Kit 2Go
+<details>
+    <summary><a name="tle4922kit2go"></a> TLE4922 Speed Sensor Kit 2Go </summary>
+<br>
 
 <img src="img/speed-2go-kit.png" width="200px">
-
-<details>
-    <summary> More info about the <b>TLE4922 speed sensor</b></summary>
 
 * [Product website]()
 * [Datasheet]()
 
 </details>
 
-#### <a name="otherHalls"></a> Other Hall sensors
+<details>
+    <summary><a name="otherHalls"></a> Other Hall sensors </summary>
+<br>
 
 This firmware library can be configured to operate any **single output open collector hall switch** of the Infineon family.
 
 In fact, this library can be used with any generic active-low single output binary sensor ;)
 
 Find out more about particular hall switches and their features on the link to the Infineon hall switches [product website]().
+
+</details>
 
 ### Verified MCU Eval Platforms
 
