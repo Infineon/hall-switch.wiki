@@ -14,6 +14,7 @@
 **4. Software Frameworks**<br>
  > Arduino<br>
     - <a href="Ino-Getting-Started">Getting Started</a><br>
+    - <a href="Ino-Library-Installation">Lib Installation</a><br>
     - <a href="Arduino-API">Arduino API</a><br>
     - <a href="PlatformIO">PlatformIO</a><br>
  > Cypress WICED<br>
