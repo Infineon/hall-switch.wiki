@@ -61,9 +61,9 @@ Once installed, you can select the one of the supported board from the menu *Too
 
 Then we simply need to install the library to use it in your project:
 
-2. **Include it in your sketch**. With the library installed in the Arduino IDE, you can include it from the menu "Sketch > Include Library > Hall-Switch". The header ``` #include <hall-switch-ino.h> ``` will be added to your sketch. You can also open and test one of the examples provided in  *File > Examples > Hall-Switch* (find an example in the [Demo Application Example](#demo-ex) section).
+2. **Include it in your sketch**. With the library installed in the Arduino IDE, you can include it from the menu "Sketch > Include Library > Hall-Switch". The header ``` #include <hall-switch-ino.h> ``` will be added to your sketch. You can also open and test one of the examples provided in  *File > Examples > Hall-Switch*
 
- Open one of the examples in *File > Examples > Hall-Switch > lib-interrupt*. 
+ Open one of the examples: *File > Examples > Hall-Switch > lib-interrupt*. 
 
 After selecting the board (Tools > Board > XMC1100 2Go*), and the proper COM port ( *Tools > Port*), the example sketch can be verified <img src="img/ard-verify-button.png" width="17"> and uploaded to the target <img src="img/ard-upload-button.png" width="17">. 
 

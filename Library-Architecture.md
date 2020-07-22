@@ -36,8 +36,8 @@ rotation calculation applications.
 These code sources can be found under *"src/corelib"*. 
 
 The core lib API provides access to all *Hall Switch* and *Hall Speed* functionalities given the 
-instances to the required PAL instances. Find more information, in the [Hall Switch API](https://github.com/Infineon/hall-switch/wiki/Hall-Switch-API) and
-[Hall Speed API](https://github.com/Infineon/hall-switch/wiki/Hall-Speed-API) sections. 
+instances to the required PAL instances. Find more information, in the [Hall Switch API](Hall-Switch-API) and
+[Hall Speed API](Hall-Speed-API) sections. 
 
 ## Platform Abstraction Layer (PAL) Interface
 
@@ -49,7 +49,7 @@ The simple *Hall Switch* specifies in its PAL modules a *GPIO class* and a *Time
 Its implementation is located in the *"src/pal"* folder.
 
 The PAL interfances functions, behaviour description and implementation details, can be 
-found in the [PAL Interface](https://github.com/Infineon/hall-switch/wiki/PAL-Interface) section.
+found in the [PAL Interface](PAL-Interface) section.
 
 ## Framework PAL
 
@@ -59,7 +59,7 @@ inherited and defined in this layer.
 
 The *"src/framework/sample_fmwk/pal"* folder contains the pal implementation for the particular framework.
 
-Find more information about the supported software development frameworks in the [Software Frameworks](https://github.com/Infineon/hall-switch/wiki/Software-Frameworks) section.
+Find more information about the supported software development frameworks in the [Software Frameworks](Software-Frameworks) section.
 
 ## Framework API Wrapper
 
@@ -76,7 +76,7 @@ programming patterns, and even framework feel and look aspects.
 
 The frameworks wrapper API files are located in the *"src/framework/sample_fmwk/wrapper"* folders.
 
-Find more information about each software development frameworks API in the [Software Frameworks](https://github.com/Infineon/hall-switch/wiki/Software-Frameworks) section.
+Find more information about each software development frameworks API in the [Software Frameworks](Software-Frameworks) section.
 
 ### Predefined Hardware Platforms
 
@@ -87,7 +87,7 @@ preconfigured instances for common and officially supported evaluation kits base
 These instances are available in the *"src/framework/sample_fmwk/wrapper/hall-switch-platf-xxx.hpp/cpp"*
 source files. 
 
-Check out the supported ones in the [Hardware Platforms](https://github.com/Infineon/hall-switch/wiki/Hardware-Platforms) section.
+Check out the supported ones in the [Hardware Platforms](Hardware-Platforms) section.
 
 
 

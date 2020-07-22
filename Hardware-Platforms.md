@@ -100,6 +100,6 @@ Check the circuit [diagram](#other-hall-sensors) above.
 
 The supported software framework already allow the usage of multiple microcontroller evaluation boards. 
 
-If still not supported, please check the [Porting Guide](https://github.com/Infineon/hall-switch/wiki/Porting-Guide) to integrate the library in your custom software framework and hardware platform.
+If still not supported, please check the [Porting Guide](Porting-Guide) to integrate the library in your custom software framework and hardware platform.
 
 
