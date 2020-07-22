@@ -1,4 +1,3 @@
-
 ### Summary - Quick Links
 
 <table>

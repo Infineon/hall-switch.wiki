@@ -1,3 +1,8 @@
+Welcome to the **Hall Switch C++ library** docs!
+
+This software enables the usage of Infineon single hall switch product family in embedded systems and applications.
+You can find all the related information in this wiki.
+
 ###  Single Hall Switch Family 
 
 Infineon offers a great variety of single output hall-effect switches for consumers, industrial, and automotive magnetic sensing applications. A broad selection of packages, and voltage, temperature and magnetic sensing operating ranges is available. These integrated circuits allow to create accurate, energy saving and compact systems, as required in brushless DC commutation and position detection applications.
@@ -11,49 +16,40 @@ Find the most suitable product for your system on the Infineon Hall Switches [we
 * Polling and interrupt mode
 * Platform main voltage and MCU controlled power mode 
 * Magnetic field rotation speed measurement
-* Cross-platform
+* Plaftorm Abstracted Architecture
+* Supported software frameworks
+    * Arduino
+    * Cypress WICED
 
 ### Wiki Sections
 
 <table>
     <tr>
-        <td>1. <a href="Home">Home</a></td>
+        <td><a href="Home">Home</a></td>
         <td> 
         </td>
     </tr>
     <tr>
-        <td>2. <a href="Getting-Started">Getting Started</a></td>
-        <td> 
-        Basic example based on the TLE4964-3M Shield 2Go, XMC 2Go and Arduino
-        </td>
-    </tr>
-    <tr>
-        <td>3. <a href="Supported-Hardware">Supported Hardware</a></td>
-        <td>
-        List of supported sensor boards and compatible sensor types
-        </td>
-    </tr>
-    <tr>
-        <td>4. <a href="Supported-Frameworks">Supported Frameworks</a></td>
-        <td>
-        List of supported supported embedded software frameworks and specific APIs
-        </td>
-    </tr>
-    <tr>
-        <td>5. <a href="Library-Details">Library Details</a></td>
+        <td><a href="Library-Details">Library Details</a></td>
         <td>
         Library architecture and general API
         </td>
     </tr>
-        <tr>
-        <td>6. <a href="Contributing">Contributing</a></td>
+    <tr>
+        <td><a href="Hardware-Platforms">Hardware Platforms</a></td>
         <td>
-        Guidelines for contributing to the project
+        List of supported sensors and microcontroller platforms
+        </td>
+    </tr>
+    <tr>
+        <td><a href="Software-Frameworks">Software Frameworks</a></td>
+        <td>
+        List of supported supported embedded software frameworks and specific APIs
         </td>
     </tr>
     </tr>
         <tr>
-        <td>7. <a href="Related-Links">Related Links</a></td>
+        <td><a href="Related-Links">Related Links</a></td>
         <td>
         Useful links related to this repository
         </td>
