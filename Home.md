@@ -25,31 +25,31 @@ Find the most suitable product for your system on the Infineon Hall Switches [we
 
 <table>
     <tr>
-        <td><a href="Home">Home</a></td>
+        <td><b>Home</b></td>
         <td> 
         </td>
     </tr>
     <tr>
-        <td><a href="Library-Details">Library Details</a></td>
+        <td><b>Library Details</b></td>
         <td>
-        Library architecture and general API
+        Library architecture, general API and usage information
         </td>
     </tr>
     <tr>
-        <td><a href="Hardware-Platforms">Hardware Platforms</a></td>
+        <td><a href="Hardware-Platforms"><b>Hardware Platforms</b></a></td>
         <td>
         List of supported sensors and microcontroller platforms
         </td>
     </tr>
     <tr>
-        <td><a href="Software-Frameworks">Software Frameworks</a></td>
+        <td><b>Software Frameworks</b></td>
         <td>
-        List of supported supported embedded software frameworks and specific APIs
+        List of supported embedded software frameworks and specific APIs
         </td>
     </tr>
     </tr>
         <tr>
-        <td><a href="Related-Links">Related Links</a></td>
+        <td><a href="Related-Links"><b>Related Links</b></a></td>
         <td>
         Useful links related to this repository
         </td>
