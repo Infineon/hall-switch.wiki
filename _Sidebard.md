@@ -10,13 +10,8 @@
 
 <br>
 <details>
-  <summary> 
-  
-  [Software Frameworks](https://github.com/Infineon/hall-switch/wiki/Software-Frameworks) 
-  
+  <summary>[Software Frameworks](https://github.com/Infineon/hall-switch/wiki/Software-Frameworks) 
   </summary>
 <br>
-
 [Software Frameworks](https://github.com/Infineon/hall-switch/wiki/Software-Frameworks)
-
 </details>
