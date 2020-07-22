@@ -9,4 +9,27 @@ The PAL interfaces are implemented as C++ pure virtual classes.
 
 ### GPIO PAL API
 
+* init()
+* deinit()
+* enableInt()
+* disableInt()
+* intEvent()      
+* read()
+* write()
+* enable()
+* disable()
+
+Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface]() Doxygen docs section.
+
 ### Timer PAL API
+
+* init()
+* deinit()       
+* start() 
+* elapsed()
+* stop()
+* delay()
+
+The Timer module is only required for the Hall Speed class. 
+
+Find the complete specification for each function of the Timer PAL interface in the [PAL Interface]() Doxygen docs section.
