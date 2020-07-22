@@ -10,8 +10,11 @@
 
 <br>
 <details>
-  <summary>[Software Frameworks](https://github.com/Infineon/hall-switch/wiki/Software-Frameworks) 
-  </summary>
+  <summary><a href="Software-Frameworks">Software Frameworks</a></summary>
 <br>
+<a href="Software-Frameworks">Software Frameworks</a>
+<a href="Software-Frameworks">Software Frameworks</a>
+
 [Software Frameworks](https://github.com/Infineon/hall-switch/wiki/Software-Frameworks)
+
 </details>
