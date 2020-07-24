@@ -15,7 +15,7 @@ Library name: ```Hall-Switch```
 
 Donwload the desired .zip library version from the repository [releases](https://github.com/Infineon/hall-switch/releases) section.
  
-:warning: As a general recommendation, downloading directly from the master branch should be avoid. Even if it should not, it could contain partial or uncompleted functional or faulty code.
+:warning: As a general recommendation, downloading directly from the master branch should be avoid. Even if it should not, it could contain incomplete or faulty code.
 
 <img src="img/gh-master-zip.png" width=200>
 
