@@ -8,16 +8,16 @@
  > <a href="Source-Tree-Structure">Source Tree Structure</a><br>
  > <a href="Preprocessor-Configuration">Preprocessor Configuration</a><br>
  > <a href="Porting-Guide">Porting Guide</a><br>
+ > <a href="Doxygen-Docs">Doxygen Docs</a><br>
 
 <a href="Hardware-Platforms"><b>3. Hardware Platforms</b></a><br>
 
 **4. Software Frameworks**<br>
- > Arduino<br>
+ > **Arduino**<br>
     - <a href="Ino-Getting-Started">Getting Started</a><br>
     - <a href="Ino-Library-Installation">Lib Installation</a><br>
     - <a href="Arduino-API">Arduino API</a><br>
     - <a href="PlatformIO">PlatformIO</a><br>
- > Cypress WICED<br>
-    - <a href="WICED-API">WICED API</a><br>
+
 
 <a href="Related-Links"><b>5. Related Links</b></a><br>
