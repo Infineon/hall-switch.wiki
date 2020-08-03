@@ -18,6 +18,10 @@
     - <a href="Ino-Library-Installation">Lib Installation</a><br>
     - <a href="Arduino-API">Arduino API</a><br>
     - <a href="PlatformIO">PlatformIO</a><br>
+ > **Cypress WICED**<br>
+    - <a href="CW-Getting-Started">Getting Started</a><br>
+    - <a href="CW-Lib-Installation">Lib Installation</a><br>
+    - <a href="WICED-API">WICED API</a><br>
 
 
 <a href="Related-Links"><b>5. Related Links</b></a><br>

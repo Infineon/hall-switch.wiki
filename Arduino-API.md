@@ -17,4 +17,4 @@ List of Arduino Hall public API functions:
 * end()
 * getSpeed()
 
-Find the complete documentation for each of the Arduino functions and and rest of the library code structures in the [Ardunino API]() Doxygen docs section.
+Find the complete documentation for each of the Arduino functions and and rest of the library code structures in the [Arduino API]() Doxygen docs section.
