@@ -32,4 +32,4 @@ Find the complete specification for each function of the GPIO PAL interface in t
 
 The Timer module is only required for the Hall Speed class. 
 
-Find the complete specification for each function of the Timer PAL interface in the [PAL Interface]() Doxygen docs section.
+Find the complete specification for each function of the Timer PAL interface in the [PAL Interface](https://infineon.github.io/hall-switch/d1/d9a/group__hspal.html) Doxygen docs section.
