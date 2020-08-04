@@ -10,7 +10,7 @@ The Doxygen comments on the *"src/pal/hall-pal-gpio.hpp"* and *"src/pal/hall-pal
 
 Consider the existing framework implementations as reference examples for you design: *"/src/frawework/sample_fmwk/pal"*. Some of the functions are optional depending on your framework and intended usage of the library. 
 
-That is the case of *init()* and *deinit()*, which take care of the hardware peripherals init/deinitialization. If this is done in your main application (or somewhere else outside the library), there is no need of delegating such initialization to the Hall Switch library. The definition of this functions can just be a return with the success return code.
+That is the case of *init()* and *deinit()*, which take care of the hardware peripherals init/deinitialization. If this is done in your main application (or somewhere else outside the library), there is no need of delegating such initialization to the Hall Switch library. The definition of these functions can just be a return with the success return code.
 
 ## Framework API Wrapper
 
@@ -47,7 +47,7 @@ For existing hardware peripheral break-out boards and shields hardware connectio
 
     A constructor accepting as argument these predefined configuration can make life even easiers to the library users.
 
-    Considering again the Arduino API as example, a Hall Switch constructor is provided which accepts *PlatformIno_T* structs:
+    Considering again the Arduino API as example, a Hall Switch constructor is provided which accepts *PlatformIno_t* structs:
 
     ```
     HallSwitchIno(PlatformIno_t hwPlatf,

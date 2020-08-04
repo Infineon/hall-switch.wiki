@@ -3,7 +3,7 @@ The interaction with the hardware and platform resources is abstracted from the 
 For such a simple sensor, the platform resources that need to be provided are:
 
 * **GPIO**. Digital input and output ports.
-* **Timer**. A timer for speed calculation related functionlities. 
+* **Timer**. A timer for speed calculation related functionalities. 
 
 The PAL interfaces are implemented as C++ pure virtual classes.
 
@@ -19,7 +19,7 @@ The PAL interfaces are implemented as C++ pure virtual classes.
 * enable()
 * disable()
 
-Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface]() Doxygen docs section.
+Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface](https://infineon.github.io/hall-switch/d1/d9a/group__hspal.html) Doxygen docs section.
 
 ### Timer PAL API
 

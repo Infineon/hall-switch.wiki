@@ -36,7 +36,7 @@ rotation calculation applications.
 These code sources can be found under *"src/corelib"*. 
 
 The core lib API provides access to all *Hall Switch* and *Hall Speed* functionalities given the 
-instances to the required PAL instances. Find more information, in the [Hall Switch API](Hall-Switch-API) and
+instances to the required PAL instances. Find more information in the [Hall Switch API](Hall-Switch-API) and
 [Hall Speed API](Hall-Speed-API) sections. 
 
 ## Platform Abstraction Layer (PAL) Interface
@@ -67,8 +67,8 @@ The idea behind this layer is to adapt the library in order to comply with the p
 of the integrated programming framework or ecosystem. 
 
 Operating system libraries, low level driver of hardware peripherals (digital input/outputs, PWM, analog 
-conversion, etc.) or other middlewares resoruces are implemented for each development framework 
-following certain patterns for functions, parameter and primitive types. 
+conversion, etc.) or other middlewares resources are implemented for each development framework 
+following certain patterns for functions, parameters, and primitive types. 
 
 At these level, certain platform functionalities required by *Hall Switch* can be already defined and adapted 
 to the API available resources: functions prototypes, framework core libraries, low level driver HAL, 

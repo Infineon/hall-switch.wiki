@@ -6,7 +6,7 @@ If you are new to PlatformIO, download and install first Visual Studio Code and 
 
 With the project created, now the library and its dependencies can be configured in the ***Platform.ini* Project File**. This file, located in the project root folder, includes one (or several) building environments *[env:__]*.
 
-In the *environment* section, the platform, board, and framework are specified.PlatformIO will take care of downloading and installing all dependencies.
+In the *environment* section, the platform, board, and framework are specified. PlatformIO will take care of downloading and installing all dependencies.
 
 In the following example, we use the XMC 2Go Evaluation Kit (only available for Arduino):
 

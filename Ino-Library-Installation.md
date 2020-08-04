@@ -5,7 +5,7 @@ The library can be installed in several ways:
 * Arduino IDE manual installation
 * PlatformIO
 
-These installation process are conveniently described in the official arduino [website](https://www.arduino.cc/en/guide/libraries).
+These installation process are conveniently described in the official Arduino [website](https://www.arduino.cc/en/guide/libraries).
 
 ### Arduino IDE Library Manager
 
@@ -15,10 +15,10 @@ Library name: ```Hall-Switch```
 
 Donwload the desired .zip library version from the repository [releases](https://github.com/Infineon/hall-switch/releases) section.
  
-:warning: As a general recommendation, downloading directly from the master branch should be avoid. Even if it should not, it could contain incomplete or faulty code.
+:warning: As a general recommendation, downloading directly from the master branch should be avoided. Even if it should not, it could contain incomplete or faulty code.
 
 <img src="img/gh-master-zip.png" width=200>
 
 ### PlatformIO
 
-Refer to the PlatformIO wiki [section](PlatformIO) and the official [website](https://docs.platformio.org/en/latest/librarymanager/quickstart.html);
+Refer to the PlatformIO wiki [section](PlatformIO) and the official [website](https://docs.platformio.org/en/latest/librarymanager/quickstart.html).

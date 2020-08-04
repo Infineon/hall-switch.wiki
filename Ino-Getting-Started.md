@@ -57,17 +57,17 @@ With everything ready, now we are going to upload and run one of the library exa
 
 1. **Select the board**. 
 
-Once installed, you can select the one of the supported board from the menu *Tools > Board:...* and configure its parameters.
+    Once installed, you can select the one of the supported board from the menu *Tools > Board:...* and configure its parameters.
 
-Then we simply need to install the library to use it in your project:
+    Then we simply need to install the library to use it in your project:
 
 2. **Include it in your sketch**. With the library installed in the Arduino IDE, you can include it from the menu "Sketch > Include Library > Hall-Switch". The header ``` #include <hall-switch-ino.h> ``` will be added to your sketch. You can also open and test one of the examples provided in  *File > Examples > Hall-Switch*
 
- Open one of the examples: *File > Examples > Hall-Switch > lib-interrupt*. 
+    Open one of the examples: *File > Examples > Hall-Switch > lib-interrupt*. 
 
-After selecting the board (Tools > Board > XMC1100 2Go*), and the proper COM port ( *Tools > Port*), the example sketch can be verified <img src="img/ard-verify-button.png" width="17"> and uploaded to the target <img src="img/ard-upload-button.png" width="17">. 
+    After selecting the board (Tools > Board > XMC1100 2Go*), and the proper COM port ( *Tools > Port*), the example sketch can be verified <img src="img/ard-verify-button.png" width="17"> and uploaded to the target <img src="img/ard-upload-button.png" width="17">. 
 
-Finally, we can check the monitor output <img src="img/ard-serial-button.png" width="17">. Do not forget to select the proper baudrate. Just move a magnet near the sensor and check the output field value changing from ON to OFF. Also the XMC2Go LED will turn on with the magnetic field presence :) 
+    Finally, we can check the monitor output <img src="img/ard-serial-button.png" width="17">. Do not forget to select the proper baudrate. Just move a magnet near the sensor and check the output field value changing from ON to OFF. Also the  XMC2Go LED will turn on with the magnetic field presence :) 
 
-<img src="img/ard-monitor-example.gif" height="230px"> <img src="img/magnetled.gif" height="230px">
+   <img src="img/ard-monitor-example.gif" height="230px"> <img src="img/magnetled.gif" height="230px">
 

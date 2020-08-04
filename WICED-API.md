@@ -1,5 +1,5 @@
 
-List of Hall Switch public API functions:
+List of WICED Hall Switch public API functions:
 
 * HallSwitch()
 * ~HallSwitch()

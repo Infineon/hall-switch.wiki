@@ -99,7 +99,7 @@ Check the [Quick Start Guide](https://www.infineon.com/dgdl/Infineon-quick_start
 The library is developed for easy portability to any general purpose microcontroller platform including a one digital input. And optionally, an additional digital output. 
 Check the circuit [diagram](#other-hall-sensors) above.
 
-The supported software framework already allow the usage of multiple microcontroller evaluation boards. 
+The supported software frameworks already allow the usage of multiple microcontroller evaluation boards. 
 
 If still not supported, please check the [Porting Guide](Porting-Guide) to integrate the library in your custom software framework and hardware platform.
 

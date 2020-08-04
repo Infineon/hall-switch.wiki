@@ -47,11 +47,11 @@ INT/GPIO3| 2                    |
 
 Then, simply connect the Eval Kit to the computer with the USB cable. 
 
-:warning: **The CYW943907AEVAL1F Eval Kit is not compatible with the [MyIOT adapter](https://www.infineon.com/cms/en/product/evaluation-boards/my-iot-adapter/)**. Although the board complies with the Arduino UNO hardware connector form factor, but not some electrical signals. In this case, the 5V signal is not allocated, thus power cannot be provided to the sensor shield.
+:warning: **The CYW943907AEVAL1F Eval Kit is not compatible with the [MyIOT adapter](https://www.infineon.com/cms/en/product/evaluation-boards/my-iot-adapter/)**. Although the board complies with the Arduino UNO hardware connector form factor, not some of its electrical signals. In this case, the 5V signal is not allocated to the correspondin pin, thus power cannot be provided to the sensor shield.
 
 #### Ready To Go!
 
-With the hardware connected, the software installed, and the several [bugs fixing](CW-Troubleshooting-Guide) changes made to the SDK, the example can be finally built and excecuted:
+With the hardware connected, the software installed, and the several [bugs fixing](CW-Troubleshooting-Guide) changes made to the SDK, the example can be finally built and run:
 
 1. Open the snip example (*apps/snip/hall_switch*) and enable interrupt or polling mode.
 
@@ -68,7 +68,7 @@ With the hardware connected, the software installed, and the several [bugs fixin
 
     <img src="img/make-target.png" height="300px">
 
-    The terminal will soon prompt the hall switch ready message.
+    The terminal will soon prompt the *Hall Switch* ready message.
     Just use the magnet to try the sensor out :) 
 
    <img src="img/putty-example.gif" height="360px">

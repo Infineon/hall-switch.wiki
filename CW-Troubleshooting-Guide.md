@@ -1,7 +1,7 @@
 
 ## Troubleshooting for C++ Builds
 
-The following changes are requires for a error free build.
+The following changes are requires for a error free build when using the *Hall Switch* library.
 Other errors might appear as different SDK components and sources are included. These are only the oned experienced during the integration of the Hall Switch library.
 
 ### Issue with C++ Include Guards
