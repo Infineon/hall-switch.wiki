@@ -62,7 +62,7 @@ For existing hardware peripheral break-out boards and shields hardware connectio
 
     extern PlatformIno_t TLE4922_2GoKit;                /**< TLE4922 Kit 2Go  */
     ```
-    Its definition is found in the correponding .cpp file.
+    Its definition can be found in the correponding .cpp file.
 
 
 

@@ -30,7 +30,7 @@ Micro-USB to USB A cable |
 
 ### Tutorial
 
-#### Software installation
+#### Software Installation
 
 0. **Install Arduino IDE**. If you are new to Arduino, please [download](https://www.arduino.cc/en/Main/Software) the program and install it first.
 
@@ -41,7 +41,7 @@ Micro-USB to USB A cable |
     <img src="img/ard-library-manager.png" width="500">
 
 
-#### Hardware setup
+#### Hardware Setup
 
 The TLE4964-3M Shield 2Go just need to be stacked on the XMC 2Go microcontroller board. 
 
@@ -51,7 +51,7 @@ Then, simply connect it to the computer with the USB cable.
 
 **Note** :warning: : If the pin headers provided are not press-fit you will need to solder them on the corresponding boards. Otherwise, use your preferred way of connecting the hardware. 
 
-#### Ready to go!
+#### Ready To Go!
 
 With everything ready, now we are going to upload and run one of the library examples. 
 
