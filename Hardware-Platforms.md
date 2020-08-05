@@ -30,7 +30,7 @@
 
 <br>
 
-* [Getting Started](Getting-Started). Check this Arduino getting started tutorial using this Shield 2Go.
+* [Getting Started](Ino-Getting-Started). Check this Arduino getting started tutorial using this Shield 2Go.
 * [Quick Start Guide S2Go](https://www.infineon.com/dgdl/Infineon-Getting%20Started%20TLE4964-3M-GettingStarted-v01_00-EN.pdf?fileId=5546d4626c1f3dc3016c247703c10dfa) (Arduino)
 * [Product website](https://www.infineon.com/cms/en/product/evaluation-boards/s2go_hall_tle4964-3m)
 * [TLE4964-3M Datasheet](https://www.infineon.com/dgdl/Infineon-TLE4964_3M-DS-v01_00-en.pdf?fileId=db3a30433cabdd35013cc94b7c0f64f9)
