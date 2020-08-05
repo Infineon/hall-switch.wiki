@@ -1,6 +1,6 @@
 ### Overview
 
-In this quick tutorial we will go through one of the hall-switch examples available for the TLE4964-3M and the XMC microcontroller familiy in Arduino.
+In this quick tutorial we will go through one of the hall-switch examples available for the TLE4964-3M and the XMC microcontroller family in Arduino.
 
 ### Required experience
 
