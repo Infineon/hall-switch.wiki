@@ -10,6 +10,6 @@ Through defines configuration the different modules of the library are condition
 
 The configuration folder includes 3 files:
 
-* *hall-config-opts.hpp*. All the library configuration macro define options.
+* *hall-conf-opts.hpp*. All the library configuration macro define options.
 * *hall-conf.hpp*. This is the actual configuration file. 
-* *hall-config-dfl.hpp*. This is the defult configuration. This file is included (```#include```) in *hall-conf.hpp*. If any optional parameter is not defined, then the default value will be set in this file. If any user selectable mandatory configuration is not set, an error will be thrown during compilation, requesting the definition of such parameter.
+* *hall-conf-dfl.hpp*. This is the defult configuration. This file is included (```#include```) in *hall-conf.hpp*. If any optional parameter is not defined, then the default value will be set in this file. If any user selectable mandatory configuration is not set, an error will be thrown during compilation, requesting the definition of such parameter.
