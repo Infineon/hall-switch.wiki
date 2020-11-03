@@ -88,4 +88,4 @@ make examples/hall-polling
 ../../../build/hall-polling
 ```
 
-Finally, we can check the terminal output. Just move a magnet near the sensor and check the output field value changing from ON to OFF.
+Finally, we can check the terminal output. Just move a magnet near the sensor and check the output field value changing from 1 to 0.
