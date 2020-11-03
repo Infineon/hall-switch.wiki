@@ -16,7 +16,7 @@ In this quick tutorial we will go through one of the C++ hall-switch examples av
 Name         | Picture |
 ---          |---      |
 [TLE4964-3M Shield 2Go](https://www.infineon.com/cms/en/product/evaluation-boards/s2go_hall_tle4964-3m/) | <img src="https://github.com/infineon/hall-switch/wiki/img/tle4964-pcb-front-small.jpg" width=100> |
-[Shield2Go Adapter for Raspberry Pi](https://www.infineon.com/cms/en/product/evaluation-boards/s2go-adapter-rasp-pi-iot) |
+[Shield2Go Adapter for Raspberry Pi](https://www.infineon.com/cms/en/product/evaluation-boards/s2go-adapter-rasp-pi-iot) | <img src="img/rpi_adapter_front.jpg" width="100"> |
 Raspberry Pi 1 B+ or newer |
 8GB+ microSD card for Raspberry Pi |
 Magnet (included with the Shield 2Go) |
@@ -33,21 +33,6 @@ Micro-USB to USB A cable |
 
 ### Tutorial
 
-#### Software Installation
-
-##### Set up Raspberry Pi with Raspberry Pi OS or similar OS.
-Check [this page](https://www.raspberrypi.org/downloads/) for instructions.
-
-##### Install required packages.
-```
-sudo apt-get install git wiringpi build-essential
-```
-
-##### Clone this library from GitHub.
-```
-git clone https://github.com/Infineon/hall-switch.git
-```
-
 #### Hardware Setup
 
 The [TLE4964-3M Shield 2Go](https://www.infineon.com/cms/en/product/evaluation-boards/s2go_hall_tle4964-3m/) can be connected to the Raspberry Pi using the [Shield2Go Adapter for Raspberry Pi](https://www.infineon.com/cms/en/product/evaluation-boards/s2go-adapter-rasp-pi-iot).
@@ -62,6 +47,27 @@ The [TLE4964-3M Shield 2Go](https://www.infineon.com/cms/en/product/evaluation-b
 <img src="img/rpi-stack-03.jpg" width="250">
 
 **Note** :warning: : If the pin headers provided are not press-fit you will need to solder them on the corresponding boards. Otherwise, use your preferred way of connecting the hardware. 
+
+#### Raspberry Pi setup
+
+Set up Raspberry Pi with Raspberry Pi OS or similar OS.
+Check [this page](https://www.raspberrypi.org/downloads/) for instructions.
+
+You can access your Raspberry Pi either using a monitor and a keyboard or using SSH in a headless setup as described [here](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md).
+
+Now insert the microSD card into your Raspberry Pi and connect a 5V power supply to boot it up.
+
+#### Software Installation
+
+##### Install required packages.
+```
+sudo apt-get install git wiringpi build-essential
+```
+
+##### Clone this library from GitHub.
+```
+git clone https://github.com/Infineon/hall-switch.git
+```
 
 #### Ready To Go!
 
