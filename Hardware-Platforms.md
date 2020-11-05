@@ -78,6 +78,7 @@ MCU Platforms |
 [XMC4700 Relax Kit for 5V Shields](https://www.infineon.com/cms/en/product/evaluation-boards/kit_xmc47_relax_5v_ad_v1/) |
 [Arduino Uno Rev3](https://store.arduino.cc/arduino-uno-rev3) | 
 [Cypress CYW943907AEVAL1F Evaluation Kit](https://www.cypress.com/documentation/development-kitsboards/cyw943907aeval1f-evaluation-kit) |
+[Raspberry Pi 1 B+ or newer](https://www.raspberrypi.org/products/) |
 
 <br>
 <details>

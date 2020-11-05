@@ -3,7 +3,7 @@ The *src/config* sources provides the C-macro level library configuration.
 Through defines configuration the different modules of the library are conditionally compiled. Thus, only the code needed is added to the binary. The main selectable parameters are:
 
 - **Hall Speed module**. It can be enabled/disabled. When disabled, the Timer module is also discarded.
-- **Software Framework**. ```#ifdef/#ifnef``` guards are added to all source files for the framework specifc sources. Through of the ```#define``` parameters, the development framework can be selected. 
+- **Software Framework**. ```#ifdef/#ifnef``` guards are added to all source files for the framework specifc sources. Through the ```#define``` parameters, the development framework can be selected. 
 
 
 ## Config Files
