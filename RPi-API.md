@@ -32,4 +32,4 @@ hs.updateBField();
 hs.getBField();
 ```
 
-Find the complete documentation for each of the Raspberry Pi functions and rest of the library code structures in the [Raspberry Pi API](https://infineon.github.io/hall-switch/db/d65/group__hsrpi.html) Doxygen docs section.
+Find the complete documentation for each of the Raspberry Pi functions and rest of the library code structures in the [Raspberry Pi](https://infineon.github.io/hall-switch/d2/d06/group__hsrpi.html) Doxygen docs section.
