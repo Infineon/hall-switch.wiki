@@ -1,5 +1,3 @@
-:warning: **This section is work in progress and the described platform is not yet available in the master branch.** :warning:
-
 ### Prerequisites
 It is assumed that you have already set up a Raspberry Pi with Raspberry Pi OS or similar and that the hardware setup is already done. If this is not the case, please refer to the [getting started page](RPi-Getting-Started).
 

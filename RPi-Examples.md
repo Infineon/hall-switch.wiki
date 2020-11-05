@@ -1,5 +1,3 @@
-:warning: **This section is work in progress and the described platform is not yet available in the master branch.** :warning:
-
 The following examples are provided for Raspberry Pi:
 
 ### lib-polling

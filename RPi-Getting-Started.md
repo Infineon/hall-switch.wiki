@@ -1,5 +1,3 @@
-:warning: **This section is work in progress and the described platform is not yet available in the master branch.** :warning:
-
 ### Overview
 
 In this quick tutorial we will go through one of the C++ hall-switch examples available for the TLE4964-3M and the Raspberry Pi.
