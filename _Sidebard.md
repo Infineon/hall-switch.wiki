@@ -11,6 +11,7 @@
  > <a href="Doxygen-Docs">Doxygen Docs</a><br>
 
 <a href="Hardware-Platforms"><b>3. Hardware Platforms</b></a><br>
+> <a href="3D-Printed-Add-Ons">3D Printed Add-Ons</a><br>
 
 **4. Software Frameworks**<br>
  > **Arduino**<br>
