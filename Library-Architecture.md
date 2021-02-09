@@ -5,7 +5,7 @@ The *Hall Switch* library follows the architecture pattern shown in the stack di
 The monolithic *core library* can be universally integrated across any low level peripheral drivers,
 embedded operating system, and middleware of each software framework.
 
-The reusability and interoperatibility is achieved by defining a Platform Abstraction Layer (PAL)
+The reusability and interoperability is achieved by defining a Platform Abstraction Layer (PAL)
 interface which is implemented by each framework for its specific hardware abstraction layer and 
 operating system resources APIs.
 
@@ -53,7 +53,7 @@ found in the [PAL Interface](PAL-Interface) section.
 
 ## Framework PAL
 
-The PAL interfaces is defined for each embedded software framework through its low level peripheral 
+The PAL interface is defined for each embedded software framework through its low level peripheral 
 drivers and operating system resources APIs. The **GPIO** and **Timer** interface abstract classes are
 inherited and defined in this layer. 
 
@@ -81,8 +81,8 @@ Find more information about each software development frameworks API in the [Sof
 ### Predefined Hardware Platforms
 
 Given a particular hardware platform and development software framework, most of the resources and its
-configuration can be already detemined by default. This part of the framework API just define some 
-preconfigured instances for common and officially supported evaluation kits based configuration. 
+configuration can be already determined by default. This part of the framework API just define some 
+pre-configured instances for common and officially supported evaluation kits based configuration. 
 
 These instances are available in the *"src/framework/sample_fmwk/wrapper/hall-switch-platf-xxx.hpp/cpp"*
 source files. 
